@@ -1,0 +1,51 @@
+product_id,product_name,category,unit_cost,reorder_point,max_stock
+PRD001,Product_1,Industrial,124.31,84,1995
+PRD002,Product_2,Pharmaceuticals,343.22,150,1756
+PRD003,Product_3,Food & Beverage,306.95,180,1636
+PRD004,Product_4,Pharmaceuticals,417.43,50,941
+PRD005,Product_5,Pharmaceuticals,90.82,54,1063
+PRD006,Product_6,Apparel,198.58,191,1791
+PRD007,Product_7,Food & Beverage,95.21,152,1909
+PRD008,Product_8,Food & Beverage,378.9,76,1910
+PRD009,Product_9,Food & Beverage,215.45,186,1636
+PRD010,Product_10,Pharmaceuticals,107.93,64,1451
+PRD011,Product_11,Industrial,286.01,139,1604
+PRD012,Product_12,Food & Beverage,20.5,91,1198
+PRD013,Product_13,Pharmaceuticals,421.93,173,612
+PRD014,Product_14,Apparel,227.63,112,501
+PRD015,Product_15,Industrial,200.6,145,1141
+PRD016,Product_16,Apparel,463.7,101,719
+PRD017,Product_17,Industrial,365.0,145,1354
+PRD018,Product_18,Pharmaceuticals,166.64,181,1748
+PRD019,Product_19,Electronics,287.37,192,884
+PRD020,Product_20,Industrial,262.81,78,1926
+PRD021,Product_21,Apparel,480.78,85,1653
+PRD022,Product_22,Pharmaceuticals,423.04,62,1576
+PRD023,Product_23,Industrial,374.92,120,1229
+PRD024,Product_24,Electronics,272.15,135,1939
+PRD025,Product_25,Electronics,295.44,77,746
+PRD026,Product_26,Food & Beverage,482.8,115,1335
+PRD027,Product_27,Food & Beverage,305.48,94,1962
+PRD028,Product_28,Apparel,141.62,111,702
+PRD029,Product_29,Industrial,151.66,183,1707
+PRD030,Product_30,Industrial,86.81,77,622
+PRD031,Product_31,Food & Beverage,12.74,77,900
+PRD032,Product_32,Industrial,214.58,157,1266
+PRD033,Product_33,Industrial,200.47,93,793
+PRD034,Product_34,Electronics,150.28,133,779
+PRD035,Product_35,Food & Beverage,11.97,79,1383
+PRD036,Product_36,Pharmaceuticals,103.43,124,697
+PRD037,Product_37,Food & Beverage,357.11,177,1481
+PRD038,Product_38,Pharmaceuticals,396.14,141,1251
+PRD039,Product_39,Electronics,304.95,178,643
+PRD040,Product_40,Apparel,463.52,170,1108
+PRD041,Product_41,Industrial,327.28,76,1724
+PRD042,Product_42,Electronics,457.91,170,1647
+PRD043,Product_43,Industrial,425.77,165,686
+PRD044,Product_44,Apparel,227.48,52,1849
+PRD045,Product_45,Apparel,52.23,152,963
+PRD046,Product_46,Electronics,188.56,186,1872
+PRD047,Product_47,Apparel,336.08,111,1159
+PRD048,Product_48,Pharmaceuticals,334.63,100,1263
+PRD049,Product_49,Apparel,297.69,108,1454
+PRD050,Product_50,Industrial,140.99,167,902

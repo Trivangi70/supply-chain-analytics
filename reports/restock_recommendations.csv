@@ -1,0 +1,51 @@
+product_id,product_name,category,stock_level,days_until_stockout,restock_urgency,recommended_order_qty,estimated_cost
+PRD048,Product_48,Pharmaceuticals,115,2.6,Critical (<3d),1330,445057.9
+PRD041,Product_41,Industrial,126,2.9,Critical (<3d),1318,431355.04
+PRD027,Product_27,Food & Beverage,132,2.9,Critical (<3d),1378,420951.44
+PRD049,Product_49,Apparel,136,3.1,High (3-7d),1337,398011.53
+PRD026,Product_26,Food & Beverage,173,3.9,High (3-7d),1348,650814.4
+PRD030,Product_30,Industrial,216,4.7,High (3-7d),1375,119363.75
+PRD022,Product_22,Pharmaceuticals,215,5.0,High (3-7d),1292,546567.68
+PRD019,Product_19,Electronics,267,6.3,High (3-7d),1275,366396.75
+PRD010,Product_10,Pharmaceuticals,306,6.9,High (3-7d),1338,144410.34
+PRD013,Product_13,Pharmaceuticals,311,7.0,High (3-7d),1334,562854.62
+PRD040,Product_40,Apparel,316,7.2,Medium (7-14d),1325,614164.0
+PRD039,Product_39,Electronics,318,7.2,Medium (7-14d),1318,401924.1
+PRD015,Product_15,Industrial,303,7.3,Medium (7-14d),1249,250549.4
+PRD025,Product_25,Electronics,347,7.8,Medium (7-14d),1336,394707.84
+PRD029,Product_29,Industrial,352,7.8,Medium (7-14d),1356,205650.96
+PRD031,Product_31,Food & Beverage,344,7.9,Medium (7-14d),1314,16740.36
+PRD028,Product_28,Apparel,377,8.4,Medium (7-14d),1345,190478.9
+PRD050,Product_50,Industrial,374,8.4,Medium (7-14d),1336,188362.64
+PRD033,Product_33,Industrial,361,8.5,Medium (7-14d),1267,253995.49
+PRD043,Product_43,Industrial,406,9.1,Medium (7-14d),1340,570531.8
+PRD014,Product_14,Apparel,407,9.3,Medium (7-14d),1314,299105.82
+PRD020,Product_20,Industrial,415,9.5,Medium (7-14d),1312,344806.72
+PRD002,Product_2,Pharmaceuticals,443,9.7,Medium (7-14d),1367,469181.74
+PRD035,Product_35,Food & Beverage,413,9.7,Medium (7-14d),1283,15357.51
+PRD004,Product_4,Pharmaceuticals,440,9.9,Medium (7-14d),1331,555599.33
+PRD017,Product_17,Industrial,471,10.8,Medium (7-14d),1309,477785.0
+PRD001,Product_1,Industrial,507,11.1,Medium (7-14d),1373,170677.63
+PRD047,Product_47,Apparel,485,11.2,Medium (7-14d),1297,435895.76
+PRD045,Product_45,Apparel,475,11.2,Medium (7-14d),1273,66488.79
+PRD016,Product_16,Apparel,482,11.2,Medium (7-14d),1286,596318.2
+PRD036,Product_36,Pharmaceuticals,502,11.4,Medium (7-14d),1324,136941.32
+PRD005,Product_5,Pharmaceuticals,522,11.8,Medium (7-14d),1322,120064.04
+PRD034,Product_34,Electronics,536,12.2,Medium (7-14d),1319,198219.32
+PRD032,Product_32,Industrial,610,13.9,Medium (7-14d),1319,283031.02
+PRD037,Product_37,Food & Beverage,596,14.0,Medium (7-14d),1280,457100.8
+PRD009,Product_9,Food & Beverage,630,14.2,Safe (>14d),1332,286979.4
+PRD038,Product_38,Pharmaceuticals,609,14.4,Safe (>14d),1272,503890.08
+PRD012,Product_12,Food & Beverage,627,14.5,Safe (>14d),1300,26650.0
+PRD006,Product_6,Apparel,661,15.2,Safe (>14d),1304,258948.32
+PRD008,Product_8,Food & Beverage,667,15.3,Safe (>14d),1307,495222.3
+PRD042,Product_42,Electronics,670,15.6,Safe (>14d),1288,589788.08
+PRD024,Product_24,Electronics,713,16.4,Safe (>14d),1302,354339.3
+PRD023,Product_23,Industrial,750,17.6,Safe (>14d),1278,479147.76
+PRD007,Product_7,Food & Beverage,852,19.2,Safe (>14d),1334,127010.14
+PRD003,Product_3,Food & Beverage,904,21.1,Safe (>14d),1288,395351.6
+PRD011,Product_11,Industrial,968,21.7,Safe (>14d),1337,382395.37
+PRD018,Product_18,Pharmaceuticals,1002,22.3,Safe (>14d),1349,224797.36
+PRD044,Product_44,Apparel,946,22.6,Safe (>14d),1258,286169.84
+PRD021,Product_21,Apparel,1125,25.4,Safe (>14d),1330,639437.4
+PRD046,Product_46,Electronics,1240,27.5,Safe (>14d),1355,255498.8

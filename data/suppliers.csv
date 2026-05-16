@@ -1,0 +1,11 @@
+supplier_id,supplier_name,region,reliability_score,avg_lead_days,contract_value
+SUP01,Supplier_A,Europe,0.73,18,435345.93
+SUP02,Supplier_B,Asia,0.64,14,232028.66
+SUP03,Supplier_C,Asia,0.96,7,449496.54
+SUP04,Supplier_D,South America,0.94,7,432917.8
+SUP05,Supplier_E,South America,0.7,11,471035.75
+SUP06,Supplier_F,North America,0.86,11,403403.29
+SUP07,Supplier_G,North America,0.92,5,351044.71
+SUP08,Supplier_H,Europe,0.82,18,311308.98
+SUP09,Supplier_I,North America,0.81,18,217527.24
+SUP10,Supplier_J,Asia,0.69,5,473060.05
